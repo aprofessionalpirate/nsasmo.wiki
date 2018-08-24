@@ -20,39 +20,31 @@ X/Y - search for:
 4D 61 72 79 20 4A 61 6E 65 20 69 73 20 44 45 41 44 21 00
 
 then 32 bytes after that
-aa = spidey left pos (00-FF)
-bb = left pos in: FF = off screen, 00 = in current screen
-cc = spidey right pos (00-FF)
-dd = right pos in: 01 = off screen, 00 = in current screen
-ee = spidey top pos (00-AF) - anything larger = off screen
-ff = spider bottom pos (00-AF)  - anything larger = off screen
+* aa = spidey left pos (00-FF)
+* bb = left pos in: FF = off screen, 00 = in current screen
+* cc = spidey right pos (00-FF)
+* dd = right pos in: 01 = off screen, 00 = in current screen
+* ee = spidey top pos (00-AF) - anything larger = off screen
+* ff = spider bottom pos (00-AF)  - anything larger = off screen
 
 Rectangle 00,00 = top left
 
+* First 4 bytes = X? (spilt into head and body??)
+* Next 4 bytes = Y?
+* Next 8 bytes = sprite?
 
-First 4 bytes = X? (spilt into head and body??)
-Next 4 bytes = Y?
-Next 8 bytes = sprite?
+* 00 00 07 00 = leftmost X (vertical)
+* F8 00 FF 00 = rightmost X (vertical)
+* 9B AF 7A 7A = bottom Y (vertical)
+* 00 07 7A 7A = top Y (horizontal)
 
+* 00 51 9B XX 00 YY 00 C0 = vertical face right
+* 00 51 9B XX 00 YY 02 C0 = vertical face left
+* 00 64 9B XX 00 YY 00 C0 = crouching face right
+* 00 64 9B XX 00 YY 02 C0 = crouching face left
 
-
-
-00 00 07 00 = leftmost X (vertical)
-F8 00 FF 00 = rightmost X (vertical)
-9B AF 7A 7A = bottom Y (vertical)
-00 07 7A 7A = top Y (horizontal)
-
-00 51 9B XX 00 YY 00 C0 = vertical face right
-00 51 9B XX 00 YY 02 C0 = vertical face left
-00 64 9B XX 00 YY 00 C0 = crouching face right
-00 64 9B XX 00 YY 02 C0 = crouching face left
-
-XX is X position and depends which way you're facing
-00 = spidey head from left (facing left)
-increases by 08 to F8
-
-
-
-
+* XX is X position and depends which way you're facing
+* 00 = spidey head from left (facing left)
+* increases by 08 to F8
 
 2056 (dec) = 1 spidey X movement
