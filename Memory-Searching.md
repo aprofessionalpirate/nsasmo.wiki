@@ -1,3 +1,8 @@
+## Sprite data
+Just after 'Mary Jane is DEAD!'.  
+First is player data, then enemy data.  
+Enemy count in level is ~38 bytes above (must be changed to allow more enemies on screen)
+
 ## Level collision data and title
 Just after 'Aunt May' is the level collision data.  
 At the end (734 bytes after 'Aunt May'), read 24 bytes for level title.  
