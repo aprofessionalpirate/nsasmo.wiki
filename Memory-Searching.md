@@ -7,7 +7,7 @@ Enemy count in level is ~38 bytes above (must be changed to allow more enemies o
 Just after 'Aunt May' is the level collision data.  
 At the end (734 bytes after 'Aunt May'), read 24 bytes for level title.  
 
-## X/Y
+## X/Y (should really be in sprite analysis)
 Search for:  
 `4D 61 72 79 20 4A 61 6E 65 20 69 73 20 44 45 41 44 21 00`
 
