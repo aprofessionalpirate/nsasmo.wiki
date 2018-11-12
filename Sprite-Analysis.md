@@ -56,17 +56,15 @@
 * 41-48 `00 00 FE A4 D0 00 33 02` - TODO
 
 ### Characters
-00-1F = Spidey
-20-25 = Mummy
-26-4F = TODO
-50-5F = Blank
+* 00-1F = Spidey
+* 20-25 = Mummy
+* 26-4F = TODO
+* 50-5F = Blank
+* 60-7F = Spidey
+* 80+ = Invalid/Corrupt
 
 ### Max reducible enemy (including header)
-00 00 00 00 00 00 00 00 5F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
-60-7F = Spidey
-80+ = Invalid/Corrupt
-
-Looks like it preloads the next screen's enemies?
+`00 00 00 00 00 00 00 00 5F 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 01 00 00 01 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00`
 
 ### Misc
 To get spidey standing still - just freeze x and y values
