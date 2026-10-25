@@ -1,3 +1,5 @@
+> **Historical research:** These original notes are preserved below. For the current VGA-only SpideyNet implementation, use [Verified game layout](Verified-Game-Layout) and [Legacy research and corrections](Legacy-Research). Actor records are 50 bytes; the native count is a 16-bit word. The older 48-byte/header interpretation is superseded.
+
 ```
             { 0x00, new SpideyLevel(0x00,"                        ",0x01) },
             { 0x01, new SpideyLevel(0x01,"Midnight                ",0x02) },

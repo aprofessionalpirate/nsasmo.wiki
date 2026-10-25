@@ -1,3 +1,5 @@
+> **Historical research:** These original notes are preserved below. For the current VGA-only SpideyNet implementation, use [Verified game layout](Verified-Game-Layout) and [Legacy research and corrections](Legacy-Research). Actor records are 50 bytes; the native count is a 16-bit word. The older 48-byte/header interpretation is superseded.
+
 ## Sprite data
 Just after 'Mary Jane is DEAD!'.  
 First is player data, then enemy data.  
